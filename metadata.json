@@ -1,0 +1,6 @@
+{
+  "name": "RPL Cybernetic Portfolio",
+  "description": "Futuristic software engineering portfolio dashboard for Azzaria, Maydreaan & Iving (Siswa RPL SMK).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
